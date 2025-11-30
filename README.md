@@ -9,6 +9,16 @@ Autonomous drone warehouse inspection system using visual-inertial SLAM for GPS-
 | ![UI](./resources/UI) | ![App](./resources/AppExecution) | ![Report](./resources/ImageReport.jpeg) |
 | Interactive trajectory selection | Real-time SLAM navigation | Captured images & metrics |
 
+## Demo Video
+
+<p align="center">
+  <a href="https://youtu.be/LRTgLQp9AR8">
+    <img src="https://img.youtube.com/vi/LRTgLQp9AR8/0.jpg" alt="Watch Demo Video">
+  </a>
+</p>
+
+<p align="center"><em>Click the image above to watch the full demonstration video</em></p>
+
 ## Quick Start
 
 ### Installation
@@ -50,7 +60,9 @@ Autonomous drone warehouse inspection system using visual-inertial SLAM for GPS-
 
 ### Control Panel
 
-![Control Interface](./resources/UI)
+<p align="center">
+  <img src="./resources/UI" alt="Control Interface" width="50%">
+</p>
 
 1. **Launch** the simulation (wait for UI to load)
 2. **Select** trajectory pattern (click button - it turns green)
@@ -60,7 +72,9 @@ Autonomous drone warehouse inspection system using visual-inertial SLAM for GPS-
 
 ### Execution
 
-![Running Inspection](./resources/AppExecution)
+<p align="center">
+  <img src="./resources/AppExecution" alt="Running Inspection">
+</p>
 
 ## Trajectory Patterns
 
@@ -220,7 +234,9 @@ Drone 0: Inspection Completed
 
 Example inspection results with captured images and SLAM accuracy metrics:
 
-![Inspection Results](./resources/ImageReport.jpeg)
+<p align="center">
+  <img src="./resources/ImageReport.jpeg" alt="Inspection Results">
+</p>
 
 ## Customization
 
